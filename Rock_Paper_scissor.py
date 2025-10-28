@@ -2,7 +2,7 @@ import random
 import time
 
 def welcome_screen():
-    print("===================================")
+    print("==================================")
     print("     Welcome to Rock Paper Scissors!")
     print("===================================")
     print("Instructions:")
